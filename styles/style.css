@@ -1,0 +1,268 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Global Styles */
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Hide Streamlit Elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Body Background with Agricultural Image */
+.stApp {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)),
+                url('https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=2070') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Main Container */
+.main {
+    padding: 20px 40px;
+}
+
+/* Title Styling */
+.title {
+    text-align: center;
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    margin-bottom: 10px;
+    padding-top: 20px;
+}
+
+/* Subtitle Styling */
+.subtitle {
+    text-align: center;
+    font-size: 20px;
+    color: #e8f5e9;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+    font-weight: 300;
+}
+
+/* Card Styling with Glassmorphism */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.2);
+    margin-bottom: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.card h3 {
+    color: #2e7d32;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #66bb6a;
+    padding-bottom: 10px;
+}
+
+.card p {
+    color: #424242;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Input Fields Styling */
+div[data-testid="stNumberInput"] > div > div > input,
+div[data-testid="stTextInput"] > div > div > input {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    border: 2px solid #a5d6a7 !important;
+    border-radius: 10px !important;
+    padding: 12px 15px !important;
+    font-size: 16px !important;
+    color: #2e7d32 !important;
+    transition: all 0.3s ease !important;
+}
+
+div[data-testid="stNumberInput"] > div > div > input:focus,
+div[data-testid="stTextInput"] > div > div > input:focus {
+    border-color: #2e7d32 !important;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.1) !important;
+    outline: none !important;
+}
+
+/* Label Styling */
+label[data-testid="stWidgetLabel"] {
+    color: #1b5e20 !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+    margin-bottom: 8px !important;
+}
+
+/* Button Styling */
+.stButton > button {
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%) !important;
+    color: white !important;
+    border-radius: 12px !important;
+    height: 55px !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    box-shadow: 0px 6px 20px rgba(46, 125, 50, 0.4) !important;
+    transition: all 0.3s ease !important;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stButton > button:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0px 10px 30px rgba(46, 125, 50, 0.6) !important;
+    background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(-1px) !important;
+}
+
+/* ------------------ Success Message - Recommended Crop Styling ------------------ */
+
+/* Success Message Container */
+div[data-testid="stSuccess"] {
+    background: rgba(255, 255, 255, 0.98) !important;  /* White-ish box */
+    backdrop-filter: blur(10px) !important;
+    border: 3px solid #2e7d32 !important;              /* Green border */
+    border-left: 8px solid #2e7d32 !important;         /* Bold left green stripe */
+    border-radius: 15px !important;
+    padding: 25px !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    box-shadow: 0px 8px 25px rgba(46, 125, 50, 0.25) !important;
+}
+
+/* Success message icon color (green) */
+div[data-testid="stSuccess"] svg {
+    fill: #2e7d32 !important;
+    color: #2e7d32 !important;
+}
+
+/* General text inside success message (fallback) */
+div[data-testid="stSuccess"] *,
+div[data-testid="stSuccess"] p,
+div[data-testid="stSuccess"] span,
+div[data-testid="stSuccess"] strong,
+div[data-testid="stSuccess"] div,
+div[data-testid="stSuccess"] code,
+div[data-testid="stSuccess"] pre {
+    color: #1b5e20 !important;  /* Default green for success messages */
+}
+
+/* ------------------ Recommended Crop Text Override ------------------ */
+/* Specifically target the inner text that shows Recommended Crop */
+div[data-testid="stSuccess"] > div > div {
+    color: #ffffff !important;   /* White text for Recommended Crop */
+}
+
+/* Table Styling */
+table {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+thead tr th {
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%) !important;
+    color: white !important;
+    font-weight: 600 !important;
+    padding: 15px !important;
+    text-align: left !important;
+    font-size: 16px !important;
+}
+
+tbody tr td {
+    padding: 12px 15px !important;
+    color: #424242 !important;
+    font-size: 15px !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+}
+
+tbody tr:hover {
+    background-color: #f1f8e9 !important;
+}
+
+/* Column Styling */
+div[data-testid="column"] {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 5px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Chart Container - REDUCED SIZE */
+div[data-testid="stImage"] {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    max-width: 700px !important;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Markdown Headings */
+h3 {
+    color: #2e7d32 !important;
+    font-weight: 600 !important;
+}
+
+/* Error Message */
+div[data-testid="stException"] {
+    background-color: rgba(255, 235, 238, 0.95) !important;
+    border-left: 5px solid #c62828 !important;
+    border-radius: 10px !important;
+    padding: 15px !important;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1b5e20;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .title {
+        font-size: 32px;
+    }
+    
+    .subtitle {
+        font-size: 16px;
+    }
+    
+    .card {
+        padding: 20px;
+    }
+    
+    div[data-testid="column"] {
+        margin: 10px 0;
+    }
+    
+    div[data-testid="stImage"] {
+        max-width: 100% !important;
+    }
+}
